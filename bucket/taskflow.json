@@ -1,12 +1,12 @@
 {
-    "version": "0.2.0",
+    "version": "0.3.0",
     "description": "開発者の作業記憶を外部化するタスク管理 CLI",
     "homepage": "https://github.com/imaeda-adeams/taskflow-releases",
     "license": "Freeware",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/imaeda-adeams/taskflow-releases/releases/download/v0.2.0/taskflow-x86_64-pc-windows-msvc.exe#/taskflow.exe",
-            "hash": "e64f2e8bdf00e0eb94efe3357088c283caed5b5187b19f9aa7ff6365ddfe104e"
+            "url": "https://github.com/imaeda-adeams/taskflow-releases/releases/download/v0.3.0/taskflow-x86_64-pc-windows-msvc.exe#/taskflow.exe",
+            "hash": "3ab69d4aca53b92d6c6479a1d56ea613b36004384bf8b5cf036aaaf64f159480"
         }
     },
     "bin": "taskflow.exe",
