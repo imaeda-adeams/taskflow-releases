@@ -18,6 +18,16 @@ GitHub / GitLab の Issue を正としてローカルに取り込み、タスク
 
 macOS / Linux では実行権限を付与してください: `chmod +x taskflow`
 
+### macOS: Homebrew でのインストール(推奨)
+
+Homebrew 経由なら Gatekeeper の警告なしで導入・更新できます(Apple Silicon のみ)。
+
+```sh
+brew tap imaeda-adeams/taskflow https://github.com/imaeda-adeams/taskflow-releases
+brew install taskflow
+# 更新: brew upgrade taskflow
+```
+
 ### Windows: scoop でのインストール(推奨)
 
 [scoop](https://scoop.sh) 経由ならブラウザの警告なしで導入・更新できます。
